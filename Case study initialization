@@ -1,0 +1,22 @@
+class Item {
+    String name;
+    double price;
+
+    Item() { name = "Unknown"; price = 0; }           // Default constructor
+    Item(String n) { name = n; price = 0; }          // Constructor with name
+    Item(String n, double p) { name = n; price = p; } // Constructor with name and price
+
+    void display() { System.out.println(name + " - " + price); }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Item i1 = new Item();
+        Item i2 = new Item("Pen");
+        Item i3 = new Item("Notebook", 50);
+
+        i1.display();
+        i2.display();
+        i3.display();
+    }
+}
